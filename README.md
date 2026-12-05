@@ -56,7 +56,7 @@ I enjoy learning by building and documenting practical projects. I am currently 
 
 ## 🤝 Connect With Me
 
-- **LinkedIn:** [Joel Elisha Tabji](https://www.linkedin.com/in/elishajoel/)
+- **LinkedIn:** [Joel Elisha Tabji](https://www.linkedin.com/in/joel-elisha-tabji-464a33165/)
 - **Email:** [elishajoel70@gmail.com](mailto:elishajoel70@gmail.com)
 - **GitHub:** [@Tabji27](https://github.com/Tabji27)
 
